@@ -1,0 +1,3 @@
+GitHub repository URL: https://github.com/NajniKhatoon/movie-watchlist
+Deployed GitHub Pages URL: https://najnikhatoon.github.io/movie-watchlist/
+Final commit hash (full, from `git rev-parse HEAD` after your last commit): a55df68cd756b02fb99e92fa5a0639c5e1985a4d
