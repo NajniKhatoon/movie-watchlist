@@ -115,12 +115,13 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
 @media (max-width: 640px) {
   .controls, .form-row { grid-template-columns: 1fr; }
   .detail-list div { grid-template-columns: 1fr; gap: 0; }
-  .site-header { padding: 0.7rem 1rem; }
+  .site-header { padding: 0.7rem 1rem; background: #0b0b0b; }
   .page { padding: 1rem 1rem 2.5rem; }
   .page.wide { padding: 0 1rem 2.5rem; }
   .hero { padding: 2rem 1rem 2.5rem; min-height: 380px; }
   .grid { grid-template-columns: repeat(2, 1fr); }
   .row-scroll > .card { flex-basis: 140px; }
+  .dash-table { display: block; overflow-x: auto; }
 }
 
 /* Posters */
@@ -191,7 +192,6 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
 .arrow.left { left: 0; }
 .arrow.right { right: 0; }
 .shelf-body:hover .arrow, .arrow:focus-visible { opacity: 1; }
-@media (hover: none) { .arrow { display: none; } }
 
 /* Carousel animations */
 .carousel > .backdrop { animation: fade-in 0.9s both; }
@@ -221,8 +221,6 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
 .film > .backdrop::after { background: linear-gradient(90deg, rgba(20, 20, 20, 0.75), rgba(20, 20, 20, 0.35)); }
 .film > .film-grid { margin-top: 0; padding-top: 2rem; text-shadow: 0 1px 4px #000; }
 
-
-
 /* My list and admin */
 .admin-list { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
 section + section { margin-top: 1.5rem; }
@@ -244,3 +242,16 @@ section + section { margin-top: 1.5rem; }
 .add-category { display: flex; flex-direction: column; gap: 0.5rem; }
 .inline-form { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
 .inline-form input { min-width: 12rem; }
+
+/* Phones: one-line navigation, visible carousel and row arrows */
+@media (max-width: 640px) {
+  .site-header nav { width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 0.25rem 0.9rem; }
+  .site-header nav a, .link-button { font-size: 0.8rem; white-space: nowrap; flex: 0 0 auto; }
+  .user-name { display: none; }
+  .carousel-nav { position: static; }
+  .carousel-nav .dot { position: relative; }
+  .carousel-prev, .carousel-next { position: absolute; top: 38%; z-index: 3; width: 2.5rem; height: 2.5rem; min-height: 0; padding: 0; border-radius: 50%; background: rgba(0, 0, 0, 0.65); font-size: 1.4rem; line-height: 1; }
+  .carousel-prev { left: 0.5rem; }
+  .carousel-next { right: 0.5rem; }
+  .arrow { opacity: 1; width: 2rem; font-size: 1.5rem; }
+}
