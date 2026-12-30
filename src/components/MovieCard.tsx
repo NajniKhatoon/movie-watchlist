@@ -13,9 +13,9 @@ export default function MovieCard({ movie, actions }: MovieCardProps) {
   return (
     <article className="card">
       <Poster movie={movie}>
-        <h3>
+        <h2>
           <Link to={`/movies/${movie.id}`}>{movie.title}</Link>
-        </h3>
+        </h2>
       </Poster>
       <div className="card-body">
         <p className="meta">
